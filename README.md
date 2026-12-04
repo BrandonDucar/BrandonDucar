@@ -8,7 +8,8 @@ example, or a contribution to one public project.
 
 [Try BREAKSHIFT](https://breakshift-maintenance-bay.dreamnet-intel.workers.dev/) |
 [Explore the projects](#project-directory) |
-[Contribute](CONTRIBUTING.md)
+[Contribute](CONTRIBUTING.md) |
+[Paid services](https://ducar-decision-audit.pages.dev/services/)
 
 ## Featured: BREAKSHIFT
 
