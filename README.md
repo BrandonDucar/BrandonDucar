@@ -64,7 +64,7 @@ license, data boundaries, and release lifecycle.
 | Hand off context or build evidence | [Warper Keeper](https://warper-keeper.dreamnet.ink) / [Proof Drop](https://proof-drop-zabal.pages.dev) | Context bundles and local evidence-file hashing with exported receipts |
 | Grade an agent's work with independent judges | [dreamnet-quorum-judge](https://github.com/BrandonDucar/dreamnet-quorum-judge) | Local dual-judge auditing with signed verdict receipts |
  | Keep agent memory tamper-evident | [verifiable-agent-memory](https://github.com/BrandonDucar/verifiable-agent-memory) | Bitemporal records with Ed25519 receipt chains   
-  Grade escrowed agent jobs before payment | [dreamnet-erc8183-evaluator](https://github.com/BrandonDucar/dreamnet-erc8183-evaluator) | Off-chain ERC-8183 evaluation that fails closed on unverifiable work |
+|   Grade escrowed agent jobs before payment | [dreamnet-erc8183-evaluator](https://github.com/BrandonDucar/dreamnet-erc8183-evaluator) | Off-chain ERC-8183 evaluation that fails closed on unverifiable work |
 
 [Browse the full public directory](https://brandonducar.github.io/BrandonDucar/) |
 [Ecosystem map](ECOSYSTEM.md) | [DreamNet](https://dreamnet.ink)
