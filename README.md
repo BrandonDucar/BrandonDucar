@@ -5,6 +5,13 @@
 I'm Brandon Ducar. I build DreamNet tools for persistent context, bounded AI work,
 and results people can inspect. Start with a working demo, a small reproducible
 example, or a contribution to one public project.
+## The verification flagships
+
+Three zero-dependency tools for the same problem — agents that grade their own homework:
+
+- **[dreamnet-quorum-judge](https://github.com/BrandonDucar/dreamnet-quorum-judge)** — a local dual-judge auditor: two different model families grade an agent's work, neither may grade its own, and every verdict carries a signed receipt.
+- **[verifiable-agent-memory](https://github.com/BrandonDucar/verifiable-agent-memory)** — tamper-evident memory for agents: bitemporal records with Ed25519 receipt chains, tested against a 21-vector adversarial benchmark.
+- **[dreamnet-erc8183-evaluator](https://github.com/BrandonDucar/dreamnet-erc8183-evaluator)** — an off-chain evaluator for ERC-8183 escrowed agent jobs: it grades completion before a signed receipt anchors, and fails closed on anything it cannot verify.
 
 [Try BREAKSHIFT](https://breakshift-maintenance-bay.dreamnet-intel.workers.dev/) |
 [Explore the projects](#project-directory) |
@@ -55,6 +62,9 @@ license, data boundaries, and release lifecycle.
 | Review agent-run context | [Darkhalo](https://darkhalo.dreamnet-intel.workers.dev) | Local-first inspection and review capsules |
 | Prepare source-linked knowledge | [Memory Weaver](https://github.com/BrandonDucar/memory-weaver) | Portable context with provenance |
 | Hand off context or build evidence | [Warper Keeper](https://warper-keeper.dreamnet.ink) / [Proof Drop](https://proof-drop-zabal.pages.dev) | Context bundles and local evidence-file hashing with exported receipts |
+| Grade an agent's work with independent judges | [dreamnet-quorum-judge](https://github.com/BrandonDucar/dreamnet-quorum-judge) | Local dual-judge auditing with signed verdict receipts |
+ | Keep agent memory tamper-evident | [verifiable-agent-memory](https://github.com/BrandonDucar/verifiable-agent-memory) | Bitemporal records with Ed25519 receipt chains   
+  Grade escrowed agent jobs before payment | [dreamnet-erc8183-evaluator](https://github.com/BrandonDucar/dreamnet-erc8183-evaluator) | Off-chain ERC-8183 evaluation that fails closed on unverifiable work |
 
 [Browse the full public directory](https://brandonducar.github.io/BrandonDucar/) |
 [Ecosystem map](ECOSYSTEM.md) | [DreamNet](https://dreamnet.ink)
